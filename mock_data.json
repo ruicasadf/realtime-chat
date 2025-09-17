@@ -1,0 +1,94 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "username": "john_doe",
+      "email": "john@example.com",
+      "avatar": "https://s3.amazonaws.com/uifaces/faces/twitter/brad_frost/128.jpg",
+      "online": true
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "username": "jane_smith",
+      "email": "jane@example.com",
+      "avatar": "https://s3.amazonaws.com/uifaces/faces/twitter/suribbles/128.jpg",
+      "online": true
+    },
+    {
+      "id": 3,
+      "name": "Bob Johnson",
+      "username": "bob_johnson",
+      "email": "bob@example.com",
+      "avatar": "https://s3.amazonaws.com/uifaces/faces/twitter/peejfancher/128.jpg",
+      "online": false
+    },
+    {
+      "id": 4,
+      "name": "Alice Brown",
+      "username": "alice_brown",
+      "email": "alice@example.com",
+      "avatar": "https://s3.amazonaws.com/uifaces/faces/twitter/stephcoue/128.jpg",
+      "online": true
+    },
+    {
+      "id": 5,
+      "name": "Charlie Davis",
+      "username": "charlie_davis",
+      "email": "charlie@example.com",
+      "avatar": "https://s3.amazonaws.com/uifaces/faces/twitter/folm/128.jpg",
+      "online": true
+    }
+  ],
+  "channels": [
+    {
+      "id": 1,
+      "name": "General",
+      "description": "General discussion",
+      "creator": 1,
+      "participants": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "created_at": "2025-01-01T10:00:00Z",
+      "messages": [
+        {
+          "id": 1,
+          "user_id": 1,
+          "content": "Welcome to the General channel!",
+          "timestamp": "2025-01-01T10:00:00Z"
+        },
+        {
+          "id": 2,
+          "user_id": 2,
+          "content": "Hello everyone!",
+          "timestamp": "2025-01-01T10:05:00Z"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Random",
+      "description": "Random conversations",
+      "creator": 2,
+      "participants": [
+        1,
+        2,
+        4
+      ],
+      "created_at": "2025-01-01T11:00:00Z",
+      "messages": [
+        {
+          "id": 3,
+          "user_id": 2,
+          "content": "This is the random channel",
+          "timestamp": "2025-01-01T11:00:00Z"
+        }
+      ]
+    }
+  ]
+}
